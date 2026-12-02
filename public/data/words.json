@@ -21,7 +21,11 @@
     { "word": "bild*er", "translation": "picture / image", "added": "2026-11-24" },
     { "word": "ei*er", "translation": "egg", "added": "2026-11-28" },
     { "word": "abendessen*", "translation": "dinner / evening meal", "added": "2026-11-28" },
-    { "word": "pferd*e", "translation": "horse", "added": "2026-11-28" }
+    { "word": "pferd*e", "translation": "horse", "added": "2026-11-28" },
+    { "word": "monat*e", "translation": "month", "added": "2026-12-02" },
+    { "word": "druck*(:)e", "translation": "pressure / print", "added": "2026-12-02" },
+    { "word": "blutdruck*", "translation": "blood pressure", "added": "2026-12-02" },
+    { "word": "strand*(:)e", "translation": "beach", "added": "2026-12-02" }
   ],
   "die": [
     { "word": "zeit*en", "translation": "time", "added": "2026-09-24" },
@@ -58,7 +62,13 @@
     { "word": "brille*n", "translation": "glasses", "added": "2026-11-28" },
     { "word": "uhr*en", "translation": "clock / watch", "added": "2026-11-28" },
     { "word": "lampe*n", "translation": "lamp", "added": "2026-11-28" },
-    { "word": "idee*n", "translation": "idea", "added": "2026-11-28" }
+    { "word": "idee*n", "translation": "idea", "added": "2026-11-28" },
+    { "word": "blume*n", "translation": "flower", "added": "2026-12-02" },
+    { "word": "woche*n", "translation": "week", "added": "2026-12-02" },
+    { "word": "nacht*(:)e", "translation": "night", "added": "2026-12-02" },
+    { "word": "ladung*en", "translation": "load / cargo", "added": "2026-12-02" },
+    { "word": "straße*n", "translation": "street", "added": "2026-12-02" },
+    { "word": "nase*n", "translation": "nose", "added": "2026-12-02" }
   ],
   "der": [
     { "word": "brief*e", "translation": "letter", "added": "2026-09-24" },

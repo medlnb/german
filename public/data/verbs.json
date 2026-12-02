@@ -798,6 +798,162 @@
         "ihr": "sucht",
         "sie/Sie": "suchen"
       }
+    },
+    {
+      "infinitive": "reisen",
+      "category": "sxz",
+      "translation": "to travel",
+      "conjugation": {
+        "ich": "reise",
+        "du": "reist",
+        "er/sie/es": "reist",
+        "wir": "reisen",
+        "ihr": "reist",
+        "sie/Sie": "reisen"
+      }
+    },
+    {
+      "infinitive": "lernen",
+      "category": "regular",
+      "translation": "to learn",
+      "conjugation": {
+        "ich": "lerne",
+        "du": "lernst",
+        "er/sie/es": "lernt",
+        "wir": "lernen",
+        "ihr": "lernt",
+        "sie/Sie": "lernen"
+      }
+    },
+    {
+      "infinitive": "schließen",
+      "category": "sxz",
+      "translation": "to close",
+      "conjugation": {
+        "ich": "schließe",
+        "du": "schließt",
+        "er/sie/es": "schließt",
+        "wir": "schließen",
+        "ihr": "schließt",
+        "sie/Sie": "schließen"
+      }
+    },
+    {
+      "infinitive": "tragen",
+      "category": "vowel_change",
+      "translation": "to carry / wear",
+      "conjugation": {
+        "ich": "trage",
+        "du": "trägst",
+        "er/sie/es": "trägt",
+        "wir": "tragen",
+        "ihr": "tragt",
+        "sie/Sie": "tragen"
+      }
+    },
+    {
+      "infinitive": "vergessen",
+      "category": "vowel_change",
+      "translation": "to forget",
+      "conjugation": {
+        "ich": "vergesse",
+        "du": "vergisst",
+        "er/sie/es": "vergisst",
+        "wir": "vergessen",
+        "ihr": "vergesst",
+        "sie/Sie": "vergessen"
+      }
+    },
+    {
+      "infinitive": "heiraten",
+      "category": "mntd",
+      "translation": "to marry",
+      "conjugation": {
+        "ich": "heirate",
+        "du": "heiratest",
+        "er/sie/es": "heiratet",
+        "wir": "heiraten",
+        "ihr": "heiratet",
+        "sie/Sie": "heiraten"
+      }
+    },
+    {
+      "infinitive": "zahlen",
+      "category": "regular",
+      "translation": "to pay",
+      "conjugation": {
+        "ich": "zahle",
+        "du": "zahlst",
+        "er/sie/es": "zahlt",
+        "wir": "zahlen",
+        "ihr": "zahlt",
+        "sie/Sie": "zahlen"
+      }
+    },
+    {
+      "infinitive": "schneiden",
+      "category": "mntd",
+      "translation": "to cut",
+      "conjugation": {
+        "ich": "schneide",
+        "du": "schneidest",
+        "er/sie/es": "schneidet",
+        "wir": "schneiden",
+        "ihr": "schneidet",
+        "sie/Sie": "schneiden"
+      }
+    },
+    {
+      "infinitive": "wiederholen",
+      "category": "regular",
+      "translation": "to repeat",
+      "conjugation": {
+        "ich": "wiederhole",
+        "du": "wiederholst",
+        "er/sie/es": "wiederholt",
+        "wir": "wiederholen",
+        "ihr": "wiederholt",
+        "sie/Sie": "wiederholen"
+      }
+    },
+    {
+      "infinitive": "schicken",
+      "category": "regular",
+      "translation": "to send",
+      "conjugation": {
+        "ich": "schicke",
+        "du": "schickst",
+        "er/sie/es": "schickt",
+        "wir": "schicken",
+        "ihr": "schickt",
+        "sie/Sie": "schicken"
+      }
+    },
+    {
+      "infinitive": "bekommen",
+      "category": "regular",
+      "translation": "to receive / get",
+      "conjugation": {
+        "ich": "bekomme",
+        "du": "bekommst",
+        "er/sie/es": "bekommt",
+        "wir": "bekommen",
+        "ihr": "bekommt",
+        "sie/Sie": "bekommen"
+      }
+    },
+    {
+      "infinitive": "kämpfen",
+      "category": "regular",
+      "translation": "to fight",
+      "conjugation": {
+        "ich": "kämpfe",
+        "du": "kämpfst",
+        "er/sie/es": "kämpft",
+        "wir": "kämpfen",
+        "ihr": "kämpft",
+        "sie/Sie": "kämpfen"
+      }
     }
   ],
   "adjektive": [
