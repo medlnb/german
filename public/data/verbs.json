@@ -954,6 +954,201 @@
         "ihr": "kämpft",
         "sie/Sie": "kämpfen"
       }
+    },
+    {
+      "infinitive": "holen",
+      "category": "regular",
+      "translation": "to fetch / get",
+      "conjugation": {
+        "ich": "hole",
+        "du": "holst",
+        "er/sie/es": "holt",
+        "wir": "holen",
+        "ihr": "holt",
+        "sie/Sie": "holen"
+      }
+    },
+    {
+      "infinitive": "parken",
+      "category": "regular",
+      "translation": "to park",
+      "conjugation": {
+        "ich": "parke",
+        "du": "parkst",
+        "er/sie/es": "parkt",
+        "wir": "parken",
+        "ihr": "parkt",
+        "sie/Sie": "parken"
+      }
+    },
+    {
+      "infinitive": "rufen",
+      "category": "regular",
+      "translation": "to call / shout",
+      "conjugation": {
+        "ich": "rufe",
+        "du": "rufst",
+        "er/sie/es": "ruft",
+        "wir": "rufen",
+        "ihr": "ruft",
+        "sie/Sie": "rufen"
+      }
+    },
+    {
+      "infinitive": "reiten",
+      "category": "mntd",
+      "translation": "to ride (a horse)",
+      "conjugation": {
+        "ich": "reite",
+        "du": "reitest",
+        "er/sie/es": "reitet",
+        "wir": "reiten",
+        "ihr": "reitet",
+        "sie/Sie": "reiten"
+      }
+    },
+    {
+      "infinitive": "schwimmen",
+      "category": "regular",
+      "translation": "to swim",
+      "conjugation": {
+        "ich": "schwimme",
+        "du": "schwimmst",
+        "er/sie/es": "schwimmt",
+        "wir": "schwimmen",
+        "ihr": "schwimmt",
+        "sie/Sie": "schwimmen"
+      }
+    },
+    {
+      "infinitive": "helfen",
+      "category": "vowel_change",
+      "translation": "to help",
+      "conjugation": {
+        "ich": "helfe",
+        "du": "hilfst",
+        "er/sie/es": "hilft",
+        "wir": "helfen",
+        "ihr": "helft",
+        "sie/Sie": "helfen"
+      }
+    },
+    {
+      "infinitive": "laufen",
+      "category": "vowel_change",
+      "translation": "to run / walk",
+      "conjugation": {
+        "ich": "laufe",
+        "du": "läufst",
+        "er/sie/es": "läuft",
+        "wir": "laufen",
+        "ihr": "lauft",
+        "sie/Sie": "laufen"
+      }
+    },
+    {
+      "infinitive": "rechnen",
+      "category": "mntd",
+      "translation": "to calculate / compute",
+      "conjugation": {
+        "ich": "rechne",
+        "du": "rechnest",
+        "er/sie/es": "rechnet",
+        "wir": "rechnen",
+        "ihr": "rechnet",
+        "sie/Sie": "rechnen"
+      }
+    },
+    {
+      "infinitive": "entschuldigen",
+      "category": "regular",
+      "translation": "to excuse / apologize",
+      "conjugation": {
+        "ich": "entschuldige",
+        "du": "entschuldigst",
+        "er/sie/es": "entschuldigt",
+        "wir": "entschuldigen",
+        "ihr": "entschuldigt",
+        "sie/Sie": "entschuldigen"
+      }
+    },
+    {
+      "infinitive": "bestätigen",
+      "category": "regular",
+      "translation": "to confirm",
+      "conjugation": {
+        "ich": "bestätige",
+        "du": "bestätigst",
+        "er/sie/es": "bestätigt",
+        "wir": "bestätigen",
+        "ihr": "bestätigt",
+        "sie/Sie": "bestätigen"
+      }
+    },
+    {
+      "infinitive": "geben",
+      "category": "vowel_change",
+      "translation": "to give",
+      "conjugation": {
+        "ich": "gebe",
+        "du": "gibst",
+        "er/sie/es": "gibt",
+        "wir": "geben",
+        "ihr": "gebt",
+        "sie/Sie": "geben"
+      }
+    },
+    {
+      "infinitive": "lohnen",
+      "category": "regular",
+      "translation": "to be worth it / reward",
+      "conjugation": {
+        "ich": "lohne",
+        "du": "lohnst",
+        "er/sie/es": "lohnt",
+        "wir": "lohnen",
+        "ihr": "lohnt",
+        "sie/Sie": "lohnen"
+      }
+    },
+    {
+      "infinitive": "heben",
+      "category": "regular",
+      "translation": "to lift / raise",
+      "conjugation": {
+        "ich": "hebe",
+        "du": "hebst",
+        "er/sie/es": "hebt",
+        "wir": "heben",
+        "ihr": "hebt",
+        "sie/Sie": "heben"
+      }
+    },
+    {
+      "infinitive": "drehen",
+      "category": "regular",
+      "translation": "to turn / rotate",
+      "conjugation": {
+        "ich": "drehe",
+        "du": "drehst",
+        "er/sie/es": "dreht",
+        "wir": "drehen",
+        "ihr": "dreht",
+        "sie/Sie": "drehen"
+      }
+    },
+    {
+      "infinitive": "packen",
+      "category": "regular",
+      "translation": "to pack",
+      "conjugation": {
+        "ich": "packe",
+        "du": "packst",
+        "er/sie/es": "packt",
+        "wir": "packen",
+        "ihr": "packt",
+        "sie/Sie": "packen"
+      }
     }
   ],
   "adjektive": [

@@ -15,6 +15,9 @@
     { "word": "sehr", "translation": "very" },
     { "word": "gut", "translation": "good" },
     { "word": "draußen", "translation": "outside" },
-    { "word": "dabei", "translation": "with it / present" }
+    { "word": "dabei", "translation": "with it / present" },
+    { "word": "höflich", "translation": "polite" },
+    { "word": "lauter", "translation": "loud / noisy" },
+    { "word": "weniger", "translation": "less / fewer" }
   ]
 }

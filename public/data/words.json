@@ -25,7 +25,12 @@
     { "word": "monat*e", "translation": "month", "added": "2026-12-02" },
     { "word": "druck*(:)e", "translation": "pressure / print", "added": "2026-12-02" },
     { "word": "blutdruck*", "translation": "blood pressure", "added": "2026-12-02" },
-    { "word": "strand*(:)e", "translation": "beach", "added": "2026-12-02" }
+    { "word": "strand*(:)e", "translation": "beach", "added": "2026-12-02" },
+    { "word": "licht*er", "translation": "light", "added": "2026-12-05" },
+    { "word": "spiel*e", "translation": "game / play", "added": "2026-12-05" },
+    { "word": "gedicht*e", "translation": "poem", "added": "2026-12-05" },
+    { "word": "lied*er", "translation": "song", "added": "2026-12-05" },
+    { "word": "möbel*", "translation": "furniture / piece of furniture", "added": "2026-12-05" }
   ],
   "die": [
     { "word": "zeit*en", "translation": "time", "added": "2026-09-24" },
@@ -68,7 +73,11 @@
     { "word": "nacht*(:)e", "translation": "night", "added": "2026-12-02" },
     { "word": "ladung*en", "translation": "load / cargo", "added": "2026-12-02" },
     { "word": "straße*n", "translation": "street", "added": "2026-12-02" },
-    { "word": "nase*n", "translation": "nose", "added": "2026-12-02" }
+    { "word": "nase*n", "translation": "nose", "added": "2026-12-02" },
+    { "word": "geduld*", "translation": "patience", "added": "2026-12-05" },
+    { "word": "besprechung*en", "translation": "meeting / discussion", "added": "2026-12-05" },
+    { "word": "wahrheit*en", "translation": "truth", "added": "2026-12-05" },
+    { "word": "polizei*", "translation": "police", "added": "2026-12-05" }
   ],
   "der": [
     { "word": "brief*e", "translation": "letter", "added": "2026-09-24" },
@@ -105,6 +114,9 @@
     { "word": "mantel*:", "translation": "coat", "added": "2026-11-28" },
     { "word": "kuchen*", "translation": "cake", "added": "2026-11-28" },
     { "word": "kuli*s", "translation": "ballpoint pen", "added": "2026-11-28" },
-    { "word": "schuh*e", "translation": "shoe", "added": "2026-11-28" }
+    { "word": "schuh*e", "translation": "shoe", "added": "2026-11-28" },
+    { "word": "berg*e", "translation": "mountain", "added": "2026-12-05" },
+    { "word": "baum*(:)e", "translation": "tree", "added": "2026-12-05" },
+    { "word": "schrank*(:)e", "translation": "cupboard / wardrobe", "added": "2026-12-05" }
   ]
 }
