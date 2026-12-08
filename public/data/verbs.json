@@ -1149,6 +1149,58 @@
         "ihr": "packt",
         "sie/Sie": "packen"
       }
+    },
+    {
+      "infinitive": "benutzen",
+      "category": "sxz",
+      "translation": "to use",
+      "conjugation": {
+        "ich": "benutze",
+        "du": "benutzt",
+        "er/sie/es": "benutzt",
+        "wir": "benutzen",
+        "ihr": "benutzt",
+        "sie/Sie": "benutzen"
+      }
+    },
+    {
+      "infinitive": "sitzen",
+      "category": "sxz",
+      "translation": "to sit",
+      "conjugation": {
+        "ich": "sitze",
+        "du": "sitzt",
+        "er/sie/es": "sitzt",
+        "wir": "sitzen",
+        "ihr": "sitzt",
+        "sie/Sie": "sitzen"
+      }
+    },
+    {
+      "infinitive": "fernsehen",
+      "category": "vowel_change",
+      "translation": "to watch TV (separable)",
+      "conjugation": {
+        "ich": "sehe fern",
+        "du": "siehst fern",
+        "er/sie/es": "sieht fern",
+        "wir": "sehen fern",
+        "ihr": "seht fern",
+        "sie/Sie": "sehen fern"
+      }
+    },
+    {
+      "infinitive": "duschen",
+      "category": "regular",
+      "translation": "to shower",
+      "conjugation": {
+        "ich": "dusche",
+        "du": "duschst",
+        "er/sie/es": "duscht",
+        "wir": "duschen",
+        "ihr": "duscht",
+        "sie/Sie": "duschen"
+      }
     }
   ],
   "adjektive": [
